@@ -434,12 +434,12 @@
         <section class="policy-block">
             <span class="lang-tag">🇺🇸 English</span>
             <h2>Privacy Policy — DriverFlow (<code>com.driverflow</code>)</h2>
-            <p><strong>Last updated:</strong> November 2026 · <strong>Support Contact:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
-            <p><strong>DriverFlow</strong> is a visual and voice road-safety assistant designed for professional rideshare and delivery drivers. This Privacy Policy transparently explains how the application works and why it <strong>does not collect, store, or share any personal or sensitive user data</strong>.</p>
+            <p><strong>Last updated:</strong> December 2026 · <strong>Support Contact:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
+            <p><strong>DriverFlow</strong> is a visual and voice road-safety assistant designed for professional Cabify, Uber, and DiDi drivers. This Privacy Policy transparently explains how the application works and why it <strong>does not collect, store, or share any personal or sensitive user data</strong>.</p>
 
             <h3>1. Prominent Disclosure on AccessibilityService API Usage</h3>
             <div class="highlight-box">
-                <p><strong>Ephemeral Read-Only Operation Without Automation:</strong> DriverFlow uses the Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) with gesture execution strictly disabled in its system configuration (<code>android:canPerformGestures="false"</code> and <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Ephemeral Read-Only Operation Without Automation:</strong> DriverFlow uses the Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) with gesture execution strictly disabled in its system configuration (<code>android:canPerformGestures="false"</code>). When a selected driver app renders offers without Accessibility text nodes (e.g., canvas/Flutter), DriverFlow may perform ephemeral, RAM-only on-device OCR (<code>canTakeScreenshot="true"</code>) that immediately discards the frame in memory without saving images or transmitting data.</p>
             </div>
             <ul>
                 <li><strong>Sole Purpose:</strong> When an incoming trip offer appears on the driver app selected by the user, the service passively reads the on-screen numerical offer values (fare amount, distance, and estimated time) in real time solely to calculate instant profitability metrics (<code>$/km</code> or <code>$/mi</code>, and <code>$/h</code>), display the high-contrast floating traffic-light indicator, and announce the rating via native Android <code>TextToSpeech</code> to reduce visual distraction while driving.</li>
@@ -459,7 +459,7 @@
 
             <h3>3. Permissions Requested and Technical Justification</h3>
             <ul>
-                <li><code>SYSTEM_ALERT_WINDOW</code> (Display over other apps): Used exclusively to render the compact floating profitability indicator over incoming ride or delivery offers.</li>
+                <li><code>SYSTEM_ALERT_WINDOW</code> (Display over other apps): Used exclusively to render the compact floating profitability indicator over incoming Cabify, Uber, and DiDi ride offers.</li>
                 <li><code>BIND_ACCESSIBILITY_SERVICE</code> (Accessibility Service): Used solely for read-only inspection of on-screen offer numbers after the user explicitly accepts the in-app Prominent Disclosure dialog.</li>
                 <li><code>BLUETOOTH</code> / <code>BLUETOOTH_CONNECT</code> &amp; <code>MODIFY_AUDIO_SETTINGS</code>: Used solely to detect connected Bluetooth headsets or vehicle audio systems and route <code>TextToSpeech</code> announcements appropriately.</li>
                 <li><code>VIBRATE</code>: Used for subtle tactile feedback when adjusting UI threshold steppers.</li>
@@ -473,14 +473,14 @@
                 <li><strong>Instant Data Deletion:</strong> You can erase all local settings, anonymous counters, and diagnostic files at any time by tapping <strong>"Reset local data"</strong> on DriverFlow's main screen, or by uninstalling the app.</li>
             </ul>
 
-            <h3>5. Free Trial &amp; In-App Purchases (Google Play Billing)</h3>
+            <h3>5. 100% Free App &amp; Optional Voluntary Donations (Google Play Billing)</h3>
             <ul>
-                <li><strong>Local Free Trial:</strong> DriverFlow includes a <strong>7-day free trial</strong> starting on first installation, tracked locally on your device with no account creation or payment card required.</li>
-                <li><strong>One-Time Lifetime Pass (Traffic Light &amp; Voice):</strong> After the trial ends, you can unlock permanent access via a single one-time in-app purchase processed exclusively by <strong>Google Play Store</strong> (<code>Google Play Billing</code>). DriverFlow never accesses, processes, or stores cards or billing data; technical purchase tokens are handled strictly by the official Google Play Billing SDK to verify and restore your license across reinstalls or devices.</li>
+                <li><strong>100% Free Forever:</strong> DriverFlow is completely free to use with all features unlocked, zero ads, no accounts, and no credit card required.</li>
+                <li><strong>Optional Voluntary Support:</strong> If you choose to leave a voluntary tip to support independent development, the optional consumable purchase is processed exclusively by <strong>Google Play Store</strong> (<code>Google Play Billing</code>). Donations unlock no extra features and DriverFlow never accesses, processes, or stores cards or billing data.</li>
             </ul>
 
             <h3>6. Non-Affiliation Disclaimer</h3>
-            <p>DriverFlow is an independent visual and voice road-safety assistant for professional drivers and couriers, and is not affiliated with, endorsed by, or sponsored by Cabify, Uber, DiDi, DoorDash, Rappi, PedidosYa, or any ride or delivery platform.</p>
+            <p>DriverFlow is an independent visual and voice road-safety assistant for professional drivers, and is not affiliated with, endorsed by, or sponsored by Cabify, Uber, or DiDi.</p>
 
             <h3>7. Contact Information</h3>
             <p>For any questions about this Privacy Policy or technical support, contact: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -509,12 +509,12 @@
         <section class="policy-block">
             <span class="lang-tag">🇪🇸 Español</span>
             <h2>Política de Privacidad — DriverFlow (<code>com.driverflow</code>)</h2>
-            <p><strong>Última actualización:</strong> Noviembre de 2026 · <strong>Contacto de Soporte:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
+            <p><strong>Última actualización:</strong> Diciembre de 2026 · <strong>Contacto de Soporte:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
             <p><strong>DriverFlow</strong> es un asistente visual y auditivo de seguridad vial diseñado para conductores profesionales y repartidores. Esta Política de Privacidad describe de forma transparente cómo opera la aplicación y por qué <strong>no recopila, almacena ni comparte datos personales o sensibles del usuario</strong>.</p>
 
             <h3>1. Divulgación Destacada sobre la API AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Solo Lectura Efímera y Sin Toques Automáticos:</strong> DriverFlow utiliza la API <code>AccessibilityService</code> de Android (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) con la capacidad de gestos estrictamente deshabilitada por configuración del sistema (<code>android:canPerformGestures="false"</code> y sin captura de pantalla <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Solo Lectura Efímera y Sin Toques Automáticos:</strong> DriverFlow utiliza la API <code>AccessibilityService</code> de Android (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) con la capacidad de gestos estrictamente deshabilitada por configuración del sistema (<code>android:canPerformGestures="false"</code>). Cuando una app seleccionada dibuja ofertas sin nodos de texto de accesibilidad (p. ej. Flutter/canvas), DriverFlow realiza lectura OCR local efímera exclusivamente en RAM (<code>canTakeScreenshot="true"</code>) descartando el cuadro de inmediato sin almacenar imágenes ni transmitir datos.</p>
             </div>
             <ul>
                 <li><strong>Propósito exclusivo:</strong> Cuando el conductor recibe una oferta de viaje o entrega en la aplicación que él mismo seleccionó, el servicio inspecciona en tiempo real los valores numéricos visibles en pantalla (tarifa ofrecida, distancia y tiempo estimado) únicamente para calcular la rentabilidad instantánea (<code>$/km</code> o <code>$/mi</code>, y <code>$/h</code>), mostrar el semáforo flotante de alto contraste y anunciar la métrica mediante voz nativa (<code>TextToSpeech</code>).</li>
@@ -548,14 +548,14 @@
                 <li><strong>Eliminación instantánea:</strong> Podés eliminar todos los ajustes locales, contadores anónimos y registros en cualquier momento tocando el botón <strong>"Restablecer datos locales"</strong> en la pantalla principal de DriverFlow, o desinstalando la aplicación.</li>
             </ul>
 
-            <h3>5. Prueba Gratuita y Compras Integradas (Google Play Billing)</h3>
+            <h3>5. App 100% Gratuita y Donaciones Voluntarias Opcionales (Google Play Billing)</h3>
             <ul>
-                <li><strong>Prueba gratuita local:</strong> DriverFlow ofrece <strong>7 días gratuitos</strong> desde la primera instalación, calculados localmente en el dispositivo sin necesidad de crear cuenta ni registrar tarjetas.</li>
-                <li><strong>Desbloqueo único (Pase Vitalicio — Semáforo y Voz):</strong> Finalizada la prueba gratuita, el usuario puede desbloquear de por vida el semáforo flotante y las alertas por voz mediante una única compra integrada gestionada exclusivamente por <strong>Google Play Store</strong> (<code>Google Play Billing</code>). DriverFlow nunca solicita, procesa ni almacena datos bancarios ni facturación; la validación y restauración de licencia se realiza exclusivamente mediante el SDK oficial de Google Play Billing.</li>
+                <li><strong>100% gratuita para siempre:</strong> DriverFlow es completamente gratuita, con todas sus funciones disponibles, sin anuncios, sin crear cuenta ni registrar tarjetas.</li>
+                <li><strong>Apoyo voluntario opcional:</strong> Si decidís apoyar el desarrollo independiente con un aporte voluntario, el pago opcional consumible es procesado exclusivamente por <strong>Google Play Store</strong> (<code>Google Play Billing</code>). Donar no desbloquea funciones adicionales y DriverFlow nunca solicita, procesa ni almacena datos bancarios ni de facturación.</li>
             </ul>
 
             <h3>6. Descargo de No Afiliación</h3>
-            <p>DriverFlow es una herramienta independiente de asistencia visual y cálculo de rentabilidad para conductores profesionales y repartidores, y no está afiliada, patrocinada ni respaldada por Cabify, Uber, DiDi, PedidosYa, Rappi, DoorDash ni ninguna otra plataforma de movilidad o reparto.</p>
+            <p>DriverFlow es una herramienta independiente de asistencia visual y cálculo de rentabilidad para conductores profesionales, y no está afiliada, patrocinada ni respaldada por Cabify, Uber ni DiDi.</p>
 
             <h3>7. Contacto</h3>
             <p>Para cualquier consulta sobre esta Política de Privacidad o soporte técnico, comunicate al correo oficial: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -584,12 +584,12 @@
         <section class="policy-block">
             <span class="lang-tag">🇧🇷 Português</span>
             <h2>Política de Privacidade — DriverFlow (<code>com.driverflow</code>)</h2>
-            <p><strong>Última atualização:</strong> Novembro de 2026 · <strong>Contato de Suporte:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
+            <p><strong>Última atualização:</strong> Dezembro de 2026 · <strong>Contato de Suporte:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
             <p><strong>DriverFlow</strong> é um assistente visual e por voz de segurança viária desenvolvido para motoristas e entregadores profissionais. Esta Política de Privacidade explica de forma transparente como o aplicativo funciona e por que <strong>não coleta, armazena nem compartilha dados pessoais ou sensíveis do usuário</strong>.</p>
 
             <h3>1. Divulgação em Destaque sobre a API AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Somente Leitura Efêmera e Sem Toques Automáticos:</strong> O DriverFlow utiliza a API <code>AccessibilityService</code> do Android (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) com gestos estritamente desativados na configuração do sistema (<code>android:canPerformGestures="false"</code> e <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Somente Leitura Efêmera e Sem Toques Automáticos:</strong> O DriverFlow utiliza a API <code>AccessibilityService</code> do Android (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) com gestos estritamente desativados na configuração do sistema (<code>android:canPerformGestures="false"</code>). Quando um app selecionado exibe ofertas sem nós de texto de acessibilidade (ex.: Flutter/canvas), o DriverFlow realiza leitura OCR local efêmera apenas em RAM (<code>canTakeScreenshot="true"</code>) e descarta o quadro imediatamente, sem salvar imagens nem enviar dados.</p>
             </div>
             <ul>
                 <li><strong>Finalidade exclusiva:</strong> Quando uma oferta aparece no aplicativo selecionado pelo usuário, o serviço lê passivamente em tempo real apenas os valores numéricos visíveis na tela (valor, distância e tempo estimado) para calcular a rentabilidade (<code>$/km</code> ou <code>$/mi</code> e <code>$/h</code>), exibir o semáforo flutuante e anunciar o resultado via <code>TextToSpeech</code>.</li>
@@ -623,14 +623,14 @@
                 <li><strong>Exclusão instantânea:</strong> Todos os dados locais podem ser apagados a qualquer momento tocando em <strong>"Redefinir dados locais"</strong> na tela principal ou desinstalando o aplicativo.</li>
             </ul>
 
-            <h3>5. Teste Gratuito e Compra Única (Google Play Billing)</h3>
+            <h3>5. App 100% Gratuito e Doações Voluntárias Opcionais (Google Play Billing)</h3>
             <ul>
-                <li><strong>Teste gratuito local:</strong> O DriverFlow inclui <strong>7 dias grátis</strong> desde a primeira instalação, controlados localmente sem criação de conta nem cartão.</li>
-                <li><strong>Passe Vitalício único:</strong> Após o teste, o desbloqueio permanente ocorre via compra única processada exclusivamente pela <strong>Google Play Store</strong> (<code>Google Play Billing</code>), sem acesso a dados bancários pelo DriverFlow.</li>
+                <li><strong>100% gratuito para sempre:</strong> O DriverFlow é totalmente gratuito, sem anúncios, sem recursos bloqueados, sem criação de conta nem cartão.</li>
+                <li><strong>Apoio voluntário opcional:</strong> Caso queira apoiar o desenvolvimento independente, a contribuição opcional consumível é processada exclusivamente pela <strong>Google Play Store</strong> (<code>Google Play Billing</code>), sem desbloquear recursos extras e sem acesso a dados bancários pelo DriverFlow.</li>
             </ul>
 
             <h3>6. Aviso de Não Afiliação</h3>
-            <p>O DriverFlow é uma ferramenta independente e não é afiliado, patrocinado nem endossado por Uber, Cabify, DiDi, 99, iFood, Rappi, PedidosYa, DoorDash ou qualquer outra plataforma.</p>
+            <p>O DriverFlow é uma ferramenta independente e não é afiliado, patrocinado nem endossado por Cabify, Uber ou DiDi.</p>
 
             <h3>7. Contato</h3>
             <p>Dúvidas sobre esta Política de Privacidade ou suporte: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -659,12 +659,12 @@
         <section class="policy-block">
             <span class="lang-tag">🇩🇪 Deutsch</span>
             <h2>Datenschutzerklärung — DriverFlow (<code>com.driverflow</code>)</h2>
-            <p><strong>Stand:</strong> November 2026 · <strong>Support-Kontakt:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
+            <p><strong>Stand:</strong> December 2026 · <strong>Support-Kontakt:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
             <p><strong>DriverFlow</strong> ist ein visueller und sprachgestützter Sicherheitsassistent für Berufskraftfahrer und Lieferkuriere. Diese Datenschutzerklärung erläutert transparent die Funktionsweise und warum <strong>keine personenbezogenen oder sensiblen Nutzerdaten erhoben, gespeichert oder weitergegeben werden</strong>.</p>
 
             <h3>1. Deutlicher Hinweis zur Android AccessibilityService API</h3>
             <div class="highlight-box">
-                <p><strong>Flüchtiger Lesezugriff ohne Automatisierung:</strong> DriverFlow nutzt die Android-API <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) mit strikt deaktivierter Gestensteuerung (<code>android:canPerformGestures="false"</code>, <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Flüchtiger Lesezugriff ohne Automatisierung:</strong> DriverFlow nutzt die Android-API <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) mit strikt deaktivierter Gestensteuerung (<code>android:canPerformGestures="false"</code>). Wenn eine ausgewählte Fahrer-App Angebote ohne Barrierefreiheits-Textknoten darstellt (z. B. Flutter/Canvas), führt DriverFlow eine lokale, flüchtige On-Device-OCR nur im RAM aus (<code>canTakeScreenshot="true"</code>) und verwirft das Bild sofort ohne Speicherung oder Übertragung.</p>
             </div>
             <ul>
                 <li><strong>Ausschließlicher Zweck:</strong> Bei eingehenden Fahrt- oder Lieferangeboten in einer vom Nutzer gewählten App liest der Dienst nur sichtbare Zahlenwerte (Fahrpreis, Distanz, geschätzte Dauer) passiv aus, berechnet Rentabilitätswerte (<code>$/km</code> bzw. <code>$/mi</code> und <code>$/h</code>), zeigt die schwebende Ampel an und liest das Ergebnis per <code>TextToSpeech</code> vor.</li>
@@ -698,14 +698,14 @@
                 <li><strong>Sofortige Löschung:</strong> Alle lokalen Daten können jederzeit über <strong>„Lokale Daten zurücksetzen“</strong> auf dem Hauptbildschirm oder per Deinstallation gelöscht werden.</li>
             </ul>
 
-            <h3>5. Kostenlose Testphase &amp; Einmalkauf (Google Play Billing)</h3>
+            <h3>5. 100 % Kostenlose App &amp; Freiwillige Spenden (Google Play Billing)</h3>
             <ul>
-                <li><strong>7 Tage kostenlos testen:</strong> Lokal ab Erstinstallation gezählt, ohne Konto oder Kreditkarte.</li>
-                <li><strong>Einmaliger Lifetime-Pass:</strong> Dauerhafte Freischaltung erfolgt ausschließlich als Einmalkauf über den <strong>Google Play Store</strong> (<code>Google Play Billing</code>) ohne Zugriff von DriverFlow auf Zahlungsdaten.</li>
+                <li><strong>Dauerhaft 100 % kostenlos:</strong> DriverFlow ist vollständig kostenlos, werbefrei und ohne gesperrte Funktionen, Konto oder Kreditkarte nutzbar.</li>
+                <li><strong>Optionale freiwillige Unterstützung:</strong> Freiwillige Trinkgelder zur Unterstützung der Entwicklung werden ausschließlich über den <strong>Google Play Store</strong> (<code>Google Play Billing</code>) als verbrauchbare Käufe abgewickelt. Spenden schalten keine Zusatzfunktionen frei und DriverFlow erhält niemals Zugriff auf Zahlungsdaten.</li>
             </ul>
 
             <h3>6. Hinweis zur Unabhängigkeit</h3>
-            <p>DriverFlow ist ein unabhängiges Werkzeug und steht in keiner Verbindung zu Uber, Cabify, DiDi, Lieferando, DoorDash, Bolt, FreeNow oder anderen Plattformen.</p>
+            <p>DriverFlow ist ein unabhängiges Werkzeug und steht in keiner Verbindung zu Cabify, Uber oder DiDi.</p>
 
             <h3>7. Kontakt</h3>
             <p>Bei Fragen oder Support-Anfragen: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -739,7 +739,7 @@
 
             <h3>1. Divulgation importante concernant l'API AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Lecture éphémère uniquement et zéro automatisation :</strong> DriverFlow utilise l'API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) avec les gestes strictement désactivés dans la configuration système (<code>android:canPerformGestures="false"</code> et <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Lecture éphémère uniquement et zéro automatisation :</strong> DriverFlow utilise l'API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) avec les gestes strictement désactivés dans la configuration système (<code>android:canPerformGestures="false"</code>). Lorsqu'une application sélectionnée affiche des offres sans nœuds texte d'accessibilité (ex. Flutter/canvas), DriverFlow effectue une lecture OCR locale éphémère en RAM (<code>canTakeScreenshot="true"</code>) et supprime immédiatement l'image sans rien enregistrer ni transmettre.</p>
             </div>
             <ul>
                 <li><strong>Finalité unique :</strong> Lorsqu'une offre apparaît dans l'application choisie par le conducteur, le service lit passivement les valeurs numériques affichées (montant, distance et durée estimée) afin de calculer la rentabilité (<code>$/km</code> ou <code>$/mi</code> et <code>$/h</code>), d'afficher le feu flottant et d'annoncer l'évaluation via <code>TextToSpeech</code>.</li>
@@ -773,14 +773,14 @@
                 <li><strong>Suppression instantanée :</strong> Effacez toutes les données à tout moment via le bouton <strong>« Réinitialiser les données locales »</strong> sur l'écran principal ou en désinstallant l'application.</li>
             </ul>
 
-            <h3>5. Essai gratuit et achat unique (Google Play Billing)</h3>
+            <h3>5. Application 100 % Gratuite &amp; Dons Volontaires Optionnels (Google Play Billing)</h3>
             <ul>
-                <li><strong>Essai gratuit de 7 jours :</strong> Calculé localement dès la première installation sans création de compte ni carte bancaire.</li>
-                <li><strong>Passe à vie unique :</strong> Déblocage permanent via un achat unique géré exclusivement par le <strong>Google Play Store</strong> (<code>Google Play Billing</code>), sans accès de DriverFlow aux données de paiement.</li>
+                <li><strong>100 % gratuit à vie :</strong> DriverFlow est entièrement gratuit, sans publicité, sans compte et sans carte bancaire.</li>
+                <li><strong>Soutien volontaire optionnel :</strong> Les dons optionnels consommables sont traités exclusivement par le <strong>Google Play Store</strong> (<code>Google Play Billing</code>). Ils ne débloquent aucune fonction supplémentaire et DriverFlow n'accède jamais aux données bancaires.</li>
             </ul>
 
             <h3>6. Clause de non-affiliation</h3>
-            <p>DriverFlow est un outil indépendant qui n'est ni affilié, ni sponsorisé, ni approuvé par Uber, Cabify, DiDi, Bolt, Deliveroo, DoorDash ou toute autre plateforme.</p>
+            <p>DriverFlow est un outil indépendant qui n'est ni affilié, ni sponsorisé, ni approuvé par Cabify, Uber ou DiDi.</p>
 
             <h3>7. Contact</h3>
             <p>Pour toute question ou assistance technique : <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -814,7 +814,7 @@
 
             <h3>1. Divulgazione in evidenza sull'API AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Sola lettura effimera senza automazione:</strong> DriverFlow utilizza l'API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) con i gesti rigorosamente disabilitati (<code>android:canPerformGestures="false"</code>, <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Sola lettura effimera senza automazione:</strong> DriverFlow utilizza l'API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) con i gesti rigorosamente disabilitati (<code>android:canPerformGestures="false"</code>). Quando un'app selezionata mostra offerte senza nodi di testo accessibili (es. Flutter/canvas), DriverFlow esegue un'OCR locale effimera solo in RAM (<code>canTakeScreenshot="true"</code>) eliminando subito il fotogramma senza salvare immagini né inviare dati.</p>
             </div>
             <ul>
                 <li><strong>Scopo esclusivo:</strong> Quando appare un'offerta nell'app selezionata dall'utente, il servizio legge passivamente i numeri sullo schermo (compenso, distanza e tempo stimato) per calcolare i parametri (<code>$/km</code> o <code>$/mi</code> e <code>$/h</code>), mostrare il semaforo flottante e pronunciare la valutazione con <code>TextToSpeech</code>.</li>
@@ -848,14 +848,14 @@
                 <li><strong>Cancellazione istantanea:</strong> Puoi azzerare tutti i dati locali in qualsiasi momento toccando <strong>«Ripristina dati locali»</strong> nella schermata principale o disinstallando l'app.</li>
             </ul>
 
-            <h3>5. Prova gratuita e acquisto una tantum (Google Play Billing)</h3>
+            <h3>5. App 100% Gratuita e Donazioni Volontarie Opzionali (Google Play Billing)</h3>
             <ul>
-                <li><strong>Prova gratuita di 7 giorni:</strong> Calcolata localmente dalla prima installazione senza account né carte.</li>
-                <li><strong>Pass a vita una tantum:</strong> Lo sblocco permanente avviene con un acquisto singolo elaborato esclusivamente da <strong>Google Play Store</strong> (<code>Google Play Billing</code>), senza accesso ai dati di pagamento.</li>
+                <li><strong>100% gratuita per sempre:</strong> DriverFlow è completamente gratuita, senza pubblicità, senza account e senza carta di credito.</li>
+                <li><strong>Supporto volontario opzionale:</strong> Eventuali donazioni volontarie consumabili sono gestite esclusivamente da <strong>Google Play Store</strong> (<code>Google Play Billing</code>). Non sbloccano funzioni extra e DriverFlow non accede mai a dati di pagamento.</li>
             </ul>
 
             <h3>6. Dichiarazione di non affiliazione</h3>
-            <p>DriverFlow è uno strumento indipendente e non è affiliato, sponsorizzato né approvato da Uber, Cabify, DiDi, Glovo, Deliveroo, DoorDash o altre piattaforme.</p>
+            <p>DriverFlow è uno strumento indipendente e non è affiliato, sponsorizzato né approvato da Cabify, Uber o DiDi.</p>
 
             <h3>7. Contatti</h3>
             <p>Per qualsiasi richiesta relativa alla privacy o supporto tecnico: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -884,12 +884,12 @@
         <section class="policy-block">
             <span class="lang-tag">🇳🇱 Nederlands</span>
             <h2>Privacybeleid — DriverFlow (<code>com.driverflow</code>)</h2>
-            <p><strong>Laatst bijgewerkt:</strong> November 2026 · <strong>Ondersteuning:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
+            <p><strong>Laatst bijgewerkt:</strong> December 2026 · <strong>Ondersteuning:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
             <p><strong>DriverFlow</strong> is een visuele en gesproken verkeersveiligheidsassistent voor professionele chauffeurs en bezorgers. Dit privacybeleid legt transparant uit waarom de app <strong>geen persoonlijke of gevoelige gegevens verzamelt, opslaat of deelt</strong>.</p>
 
             <h3>1. Duidelijke Verklaring over de AccessibilityService API</h3>
             <div class="highlight-box">
-                <p><strong>Vluchtig Alleen-Lezen zonder Automatisering:</strong> DriverFlow gebruikt de Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) waarbij gebaren strikt zijn uitgeschakeld (<code>android:canPerformGestures="false"</code>, <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Vluchtig Alleen-Lezen zonder Automatisering:</strong> DriverFlow gebruikt de Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) waarbij gebaren strikt zijn uitgeschakeld (<code>android:canPerformGestures="false"</code>). Wanneer een gekozen chauffeursapp aanbiedingen zonder toegankelijkheidstekst toont (bijv. Flutter/canvas), voert DriverFlow lokale, vluchtige on-device OCR uit in RAM (<code>canTakeScreenshot="true"</code>) zonder afbeeldingen op te slaan of gegevens te verzenden.</p>
             </div>
             <ul>
                 <li><strong>Uitsluitend doel:</strong> Bij een inkomende rit- of bezorgopdracht in de door u gekozen app leest de service passief de zichtbare cijfers (tarief, afstand en geschatte tijd) om direct de rentabiliteit (<code>$/km</code> of <code>$/mi</code> en <code>$/h</code>) te berekenen, het zwevende verkeerslicht te tonen en het resultaat via <code>TextToSpeech</code> uit te spreken.</li>
@@ -923,14 +923,14 @@
                 <li><strong>Direct verwijderen:</strong> Wis alle lokale gegevens op elk moment via <strong>'Lokale gegevens resetten'</strong> op het hoofdscherm of door de app te verwijderen.</li>
             </ul>
 
-            <h3>5. Gratis Proefperiode en Eenmalige Aankoop (Google Play Billing)</h3>
+            <h3>5. 100% Gratis App &amp; Vrijwillige Donaties (Google Play Billing)</h3>
             <ul>
-                <li><strong>7 dagen gratis proberen:</strong> Lokaal bijgehouden vanaf de eerste installatie zonder account of creditcard.</li>
-                <li><strong>Eenmalige Lifetime Pass:</strong> Permanente ontgrendeling via één aankoop via de <strong>Google Play Store</strong> (<code>Google Play Billing</code>); DriverFlow verwerkt nooit betaalgegevens.</li>
+                <li><strong>Altijd 100% gratis:</strong> DriverFlow is volledig gratis zonder advertenties, account of betaalkaart.</li>
+                <li><strong>Optionele vrijwillige steun:</strong> Vrijwillige bijdragen worden uitsluitend verwerkt via <strong>Google Play Store</strong> (<code>Google Play Billing</code>). Donaties ontgrendelen geen extra functies en DriverFlow heeft nooit toegang tot betaalgegevens.</li>
             </ul>
 
             <h3>6. Disclaimer van Onafhankelijkheid</h3>
-            <p>DriverFlow is een onafhankelijke tool en is niet gelieerd aan of gesponsord door Uber, Cabify, DiDi, Bolt, Thuisbezorgd, DoorDash of andere platformen.</p>
+            <p>DriverFlow is een onafhankelijke tool en is niet gelieerd aan of gesponsord door Cabify, Uber of DiDi.</p>
 
             <h3>7. Contact</h3>
             <p>Voor vragen over dit privacybeleid of ondersteuning: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -964,7 +964,7 @@
 
             <h3>1. Wyraźne ujawnienie dotyczące API AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Wyłącznie ulotny odczyt bez automatyzacji:</strong> DriverFlow korzysta z API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) ze ściśle wyłączoną obsługą gestów (<code>android:canPerformGestures="false"</code> oraz <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Wyłącznie ulotny odczyt bez automatyzacji:</strong> DriverFlow korzysta z API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) ze ściśle wyłączoną obsługą gestów (<code>android:canPerformGestures="false"</code>). Gdy wybrana aplikacja renderuje oferty bez węzłów tekstowych dostępności (np. Flutter/canvas), DriverFlow wykonuje lokalny, ulotny odczyt OCR wyłącznie w pamięci RAM (<code>canTakeScreenshot="true"</code>) bez zapisywania obrazów ani wysyłania danych.</p>
             </div>
             <ul>
                 <li><strong>Wyłączny cel:</strong> Gdy na ekranie wybranej aplikacji kierowcy pojawi się oferta zlecenia, usługa pasywnie odczytuje widoczne wartości liczbowe (stawka, dystans, czas) wyłącznie w celu obliczenia opłacalności (<code>$/km</code> lub <code>$/mi</code> oraz <code>$/h</code>), wyświetlenia pływającej sygnalizacji świetlnej i ogłoszenia oceny przez <code>TextToSpeech</code>.</li>
@@ -998,14 +998,14 @@
                 <li><strong>Natychmiastowe usunięcie:</strong> Wszystkie lokalne dane można usunąć w dowolnym momencie przyciskiem <strong>„Resetuj dane lokalne”</strong> na ekranie głównym lub odinstalowując aplikację.</li>
             </ul>
 
-            <h3>5. Okres próbny i zakup jednorazowy (Google Play Billing)</h3>
+            <h3>5. Aplikacja w 100% Darmowa i Dobrowolne Wsparcie (Google Play Billing)</h3>
             <ul>
-                <li><strong>7-dniowy okres próbny:</strong> Liczony lokalnie od pierwszej instalacji bez zakładania konta ani podawania karty.</li>
-                <li><strong>Jednorazowy dostęp dożywotni:</strong> Stałe odblokowanie realizowane jest wyłącznie przez pojedynczy zakup w <strong>Google Play Store</strong> (<code>Google Play Billing</code>), bez dostępu aplikacji do danych płatniczych.</li>
+                <li><strong>100% za darmo na zawsze:</strong> DriverFlow jest całkowicie darmowy, bez reklam, konta i karty płatniczej.</li>
+                <li><strong>Dobrowolne wsparcie opcjonalne:</strong> Opcjonalne darowizny obsługiwane są wyłącznie przez <strong>Google Play Store</strong> (<code>Google Play Billing</code>). Nie odblokowują żadnych dodatkowych funkcji, a DriverFlow nie ma dostępu do danych płatniczych.</li>
             </ul>
 
             <h3>6. Informacja o braku powiązań</h3>
-            <p>DriverFlow jest niezależnym narzędziem i nie jest powiązany ani wspierany przez Uber, Cabify, DiDi, Bolt, Glovo, DoorDash ani żadną inną platformę.</p>
+            <p>DriverFlow jest niezależnym narzędziem i nie jest powiązany ani wspierany przez Cabify, Uber ani DiDi.</p>
 
             <h3>7. Kontakt</h3>
             <p>W sprawach dotyczących prywatności lub wsparcia technicznego: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1039,7 +1039,7 @@
 
             <h3>1. Informare clară privind API-ul AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Doar citire efemeră fără automatizare:</strong> DriverFlow folosește API-ul Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) cu gesturile strict dezactivate în sistem (<code>android:canPerformGestures="false"</code> și <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Doar citire efemeră fără automatizare:</strong> DriverFlow folosește API-ul Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) cu gesturile strict dezactivate în sistem (<code>android:canPerformGestures="false"</code>). Când o aplicație selectată afișează oferte fără noduri text de accesibilitate (ex. Flutter/canvas), DriverFlow efectuează OCR local efemer exclusiv în RAM (<code>canTakeScreenshot="true"</code>), fără a salva imagini sau a transmite date.</p>
             </div>
             <ul>
                 <li><strong>Scop exclusiv:</strong> Când apare o ofertă în aplicația selectată de șofer, serviciul citește pasiv valorile numerice de pe ecran (tarif, distanță, durată) doar pentru a calcula rentabilitatea (<code>$/km</code> sau <code>$/mi</code> și <code>$/h</code>), a afișa semaforul flotant și a anunța evaluarea prin <code>TextToSpeech</code>.</li>
@@ -1073,14 +1073,14 @@
                 <li><strong>Ștergere instantanee:</strong> Puteți șterge oricând toate datele locale atingând <strong>„Resetează datele locale”</strong> din ecranul principal sau dezinstalând aplicația.</li>
             </ul>
 
-            <h3>5. Perioadă de probă și achiziție unică (Google Play Billing)</h3>
+            <h3>5. Aplicație 100% Gratuită și Donații Voluntare Opționale (Google Play Billing)</h3>
             <ul>
-                <li><strong>7 zile gratuit:</strong> Urmărite local de la prima instalare, fără cont și fără card.</li>
-                <li><strong>Abonament unic pe viață:</strong> Deblocarea permanentă se face printr-o singură achiziție prin <strong>Google Play Store</strong> (<code>Google Play Billing</code>), fără acces la date bancare.</li>
+                <li><strong>100% gratuită mereu:</strong> DriverFlow este complet gratuită, fără reclame, fără cont și fără card.</li>
+                <li><strong>Sprijin voluntar opțional:</strong> Contribuțiile opționale consumabile sunt procesate exclusiv prin <strong>Google Play Store</strong> (<code>Google Play Billing</code>), fără funcții extra blocate și fără acces la date bancare.</li>
             </ul>
 
             <h3>6. Declarație de neafiliere</h3>
-            <p>DriverFlow este un instrument independent și nu este afiliat, sponsorizat sau susținut de Uber, Bolt, Cabify, DiDi, Glovo, DoorDash sau altă platformă.</p>
+            <p>DriverFlow este un instrument independent și nu este afiliat, sponsorizat sau susținut de Cabify, Uber sau DiDi.</p>
 
             <h3>7. Contact</h3>
             <p>Pentru întrebări privind confidențialitatea sau suport tehnic: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1114,7 +1114,7 @@
 
             <h3>1. Раскрытие информации об использовании AccessibilityService API</h3>
             <div class="highlight-box">
-                <p><strong>Только эфемерное чтение без автоматизации:</strong> DriverFlow использует Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) со строго отключёнными жестами (<code>android:canPerformGestures="false"</code>, <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Только эфемерное чтение без автоматизации:</strong> DriverFlow использует Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) со строго отключёнными жестами (<code>android:canPerformGestures="false"</code>). Если выбранное приложение отображает заказы без текстовых узлов доступности (например, Flutter/canvas), DriverFlow выполняет локальное эфемерное OCR только в ОЗУ (<code>canTakeScreenshot="true"</code>) без сохранения изображений и без передачи данных.</p>
             </div>
             <ul>
                 <li><strong>Единственная цель:</strong> При поступлении предложения в выбранном пользователем приложении сервис пассивно считывает числовые значения с экрана (стоимость, расстояние и время), чтобы рассчитать выгодность (<code>$/км</code> или <code>$/миля</code> и <code>$/ч</code>), показать плавающий светофор и озвучить оценку через <code>TextToSpeech</code>.</li>
@@ -1148,14 +1148,14 @@
                 <li><strong>Мгновенное удаление:</strong> Все локальные данные можно очистить в любой момент кнопкой <strong>«Сбросить локальные данные»</strong> на главном экране или удалив приложение.</li>
             </ul>
 
-            <h3>5. Пробный период и разовая покупка (Google Play Billing)</h3>
+            <h3>5. 100% Бесплатное приложение и добровольная поддержка (Google Play Billing)</h3>
             <ul>
-                <li><strong>7 дней бесплатно:</strong> Отсчитываются локально с первой установки без регистрации и карты.</li>
-                <li><strong>Пожизненный доступ:</strong> Постоянная разблокировка оформляется одной покупкой исключительно через <strong>Google Play Store</strong> (<code>Google Play Billing</code>).</li>
+                <li><strong>100% бесплатно навсегда:</strong> DriverFlow полностью бесплатен, без рекламы, регистрации и банковских карт.</li>
+                <li><strong>Добровольная поддержка:</strong> Необязательные разовые пожертвования обрабатываются исключительно через <strong>Google Play Store</strong> (<code>Google Play Billing</code>). Они не открывают скрытых функций, а DriverFlow не имеет доступа к платёжным данным.</li>
             </ul>
 
             <h3>6. Отказ от аффилированности</h3>
-            <p>DriverFlow является независимым инструментом и не связан, не спонсируется и не поддерживается Uber, Cabify, DiDi, Яндекс, DoorDash или другими платформами.</p>
+            <p>DriverFlow является независимым инструментом и не связан, не спонсируется и не поддерживается Cabify, Uber или DiDi.</p>
 
             <h3>7. Контакты</h3>
             <p>По вопросам конфиденциальности и технической поддержки: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1189,7 +1189,7 @@
 
             <h3>1. AccessibilityService API Kullanımı Hakkında Açık Bildirim</h3>
             <div class="highlight-box">
-                <p><strong>Otomasyon Olmadan Yalnızca Geçici Okuma:</strong> DriverFlow, Android <code>AccessibilityService</code> API'sini (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) sistem ayarlarında hareket yeteneği tamamen kapalı olarak kullanır (<code>android:canPerformGestures="false"</code> ve <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Otomasyon Olmadan Yalnızca Geçici Okuma:</strong> DriverFlow, Android <code>AccessibilityService</code> API'sini (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) sistem ayarlarında hareket yeteneği tamamen kapalı olarak kullanır (<code>android:canPerformGestures="false"</code>). Seçilen sürücü uygulaması erişilebilirlik metin düğümleri olmadan teklif çizdiğinde (ör. Flutter/canvas), DriverFlow yalnızca RAM'de geçici cihaz içi OCR (<code>canTakeScreenshot="true"</code>) uygular; hiçbir görüntü kaydedilmez veya iletilmez.</p>
             </div>
             <ul>
                 <li><strong>Tek amaç:</strong> Kullanıcının seçtiği uygulamada bir teklif göründüğünde servis yalnızca ekrandaki sayısal değerleri (ücret, mesafe, süre) pasif olarak okuyup kârlılığı (<code>$/km</code> veya <code>$/mi</code> ve <code>$/h</code>) hesaplar, kayan trafik ışığını gösterir ve <code>TextToSpeech</code> ile seslendirir.</li>
@@ -1223,14 +1223,14 @@
                 <li><strong>Anında silme:</strong> Ana ekrandaki <strong>'Yerel verileri sıfırla'</strong> düğmesiyle veya uygulamayı kaldırarak tüm yerel verileri silebilirsiniz.</li>
             </ul>
 
-            <h3>5. Ücretsiz Deneme ve Tek Seferlik Satın Alma (Google Play Billing)</h3>
+            <h3>5. %100 Ücretsiz Uygulama ve Gönüllü Destek (Google Play Billing)</h3>
             <ul>
-                <li><strong>7 gün ücretsiz deneme:</strong> Hesap veya kart gerektirmeden ilk kurulumdan itibaren yerel olarak takip edilir.</li>
-                <li><strong>Tek seferlik Ömür Boyu Geçiş:</strong> Kalıcı erişim yalnızca <strong>Google Play Store</strong> (<code>Google Play Billing</code>) üzerinden tek seferlik satın alma ile sağlanır.</li>
+                <li><strong>Her zaman %100 ücretsiz:</strong> DriverFlow tamamen ücretsiz, reklamsız, hesapsız ve kartsız kullanılabilir.</li>
+                <li><strong>İsteğe bağlı gönüllü destek:</strong> Gönüllü katkılar yalnızca <strong>Google Play Store</strong> (<code>Google Play Billing</code>) üzerinden işlenir. Ek özellik açmaz ve DriverFlow ödeme bilgilerine erişmez.</li>
             </ul>
 
             <h3>6. Bağlantısızlık Bildirimi</h3>
-            <p>DriverFlow bağımsız bir araçtır; Uber, Cabify, DiDi, BiTaksi, Getir, DoorDash veya herhangi bir platformla bağlantılı değildir.</p>
+            <p>DriverFlow bağımsız bir araçtır; Cabify, Uber veya DiDi ile bağlantılı değildir.</p>
 
             <h3>7. İletişim</h3>
             <p>Gizlilik veya teknik destek için iletişim: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1264,7 +1264,7 @@
 
             <h3>1. إفصاح بارز حول استخدام واجهة AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>قراءة مؤقتة فقط بدون أتمتة:</strong> يستخدم DriverFlow واجهة Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) مع تعطيل تنفيذ الإيماءات بشكل صارم في إعدادات النظام (<code>android:canPerformGestures="false"</code> و<code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>قراءة مؤقتة فقط بدون أتمتة:</strong> يستخدم DriverFlow واجهة Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) مع تعطيل تنفيذ الإيماءات بشكل صارم في إعدادات النظام (<code>android:canPerformGestures="false"</code>). وعندما يعرض تطبيق القيادة المحدد عروضاً دون عقد نصية لإمكانية الوصول (مثل Flutter)، يستخدم DriverFlow قراءة OCR محلية مؤقتة في الذاكرة RAM فقط (<code>canTakeScreenshot="true"</code>) ويحذف الإطار فوراً دون حفظ صور أو إرسال بيانات.</p>
             </div>
             <ul>
                 <li><strong>الغرض الحصري:</strong> عند ظهور عرض رحلة أو توصيل في التطبيق الذي يختاره المستخدم، يقرأ التطبيق بشكل سلبي القيم الرقمية الظاهرة على الشاشة فقط (الأجرة، المسافة، والوقت المقدر) لحساب الجدوى الفورية (<code>$/كم</code> أو <code>$/ميل</code> و<code>$/ساعة</code>)، وعرض إشارة المرور العائمة وإعلان التقييم عبر <code>TextToSpeech</code>.</li>
@@ -1298,14 +1298,14 @@
                 <li><strong>الحذف الفوري:</strong> يمكنك مسح جميع البيانات المحلية في أي وقت عبر زر <strong>«إعادة ضبط البيانات المحلية»</strong> في الشاشة الرئيسية أو بإلغاء تثبيت التطبيق.</li>
             </ul>
 
-            <h3>5. التجربة المجانية والشراء لمرة واحدة (Google Play Billing)</h3>
+            <h3>5. تطبيق مجاني 100% ودعم طوعي اختياري (Google Play Billing)</h3>
             <ul>
-                <li><strong>تجربة مجانية لمدة 7 أيام:</strong> تُحتسب محلياً من أول تثبيت دون إنشاء حساب أو بطاقة بنكية.</li>
-                <li><strong>الترخيص الدائم لمرة واحدة:</strong> يتم الفتح الدائم عبر عملية شراء واحدة تتم حصرياً عبر <strong>Google Play Store</strong> (<code>Google Play Billing</code>).</li>
+                <li><strong>مجاني 100% للأبد:</strong> تطبيق DriverFlow مجاني بالكامل دون إعلانات أو حسابات أو بطاقات دفع.</li>
+                <li><strong>دعم طوعي اختياري:</strong> تتم معالجة أي مساهمة طوعية اختيارية حصرياً عبر <strong>Google Play Store</strong> (<code>Google Play Billing</code>)، ولا تفتح أي ميزات إضافية ولا يصل DriverFlow إلى بيانات الدفع.</li>
             </ul>
 
             <h3>6. إخلاء المسؤولية وعدم الانتماء</h3>
-            <p>DriverFlow أداة مستقلة ولا يتبع ولا يُرعى ولا يُعتمد من قبل Uber أو Careem أو Cabify أو DiDi أو أي منصة أخرى.</p>
+            <p>DriverFlow أداة مستقلة ولا يتبع ولا يُرعى ولا يُعتمد من قبل Cabify أو Uber أو DiDi.</p>
 
             <h3>7. التواصل</h3>
             <p>لأي استفسار حول الخصوصية أو الدعم الفني: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1339,7 +1339,7 @@
 
             <h3>1. AccessibilityService API के उपयोग का प्रमुख प्रकटीकरण</h3>
             <div class="highlight-box">
-                <p><strong>बिना ऑटोमेशन के अस्थायी रीड-ओनली संचालन:</strong> DriverFlow सिस्टम कॉन्फ़िगरेशन में जेस्चर को सख्ती से बंद रखते हुए Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) का उपयोग करता है (<code>android:canPerformGestures="false"</code>, <code>canTakeScreenshot="false"</code>)।</p>
+                <p><strong>बिना ऑटोमेशन के अस्थायी रीड-ओनली संचालन:</strong> DriverFlow सिस्टम कॉन्फ़िगरेशन में जेस्चर को सख्ती से बंद रखते हुए Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) का उपयोग करता है (<code>android:canPerformGestures="false"</code>)। जब कोई चयनित ड्राइवर ऐप बिना एक्सेसिबिलिटी टेक्स्ट नोड्स के ऑफ़र दिखाता है (जैसे Flutter/canvas), तो DriverFlow केवल RAM में अस्थायी ऑन-डिवाइस OCR (<code>canTakeScreenshot="true"</code>) चलाता है और कोई छवि सहेजे या डेटा भेजे बिना तुरंत हटा देता है।</p>
             </div>
             <ul>
                 <li><strong>एकमात्र उद्देश्य:</strong> उपयोगकर्ता द्वारा चुने गए ऐप पर नया ऑफ़र आने पर, सेवा केवल लाभप्रदता (<code>$/km</code> या <code>$/mi</code> और <code>$/h</code>) की गणना करने, फ़्लोटिंग ट्रैफ़िक लाइट दिखाने और <code>TextToSpeech</code> से बोलकर बताने के लिए स्क्रीन के संख्यात्मक मान निष्क्रिय रूप से पढ़ती है।</li>
@@ -1373,14 +1373,14 @@
                 <li><strong>तुरंत हटाना:</strong> मुख्य स्क्रीन पर <strong>'स्थानीय डेटा रीसेट करें'</strong> दबाकर या ऐप अनइंस्टॉल करके कभी भी सारा डेटा मिटाया जा सकता है।</li>
             </ul>
 
-            <h3>5. मुफ़्त ट्रायल और एकमुश्त खरीदारी (Google Play Billing)</h3>
+            <h3>5. 100% मुफ़्त ऐप और स्वैच्छिक सहयोग (Google Play Billing)</h3>
             <ul>
-                <li><strong>7-दिन का मुफ़्त ट्रायल:</strong> बिना खाता या कार्ड के पहली इंस्टॉलेशन से डिवाइस पर स्थानीय रूप से गिना जाता है।</li>
-                <li><strong>एकमुश्त लाइफटाइम पास:</strong> स्थायी अनलॉक केवल <strong>Google Play Store</strong> (<code>Google Play Billing</code>) द्वारा संसाधित एकल खरीदारी से होता है।</li>
+                <li><strong>हमेशा 100% मुफ़्त:</strong> DriverFlow बिना विज्ञापन, बिना अकाउंट और बिना कार्ड के पूरी तरह मुफ़्त है।</li>
+                <li><strong>वैकल्पिक स्वैच्छिक सहयोग:</strong> कोई भी स्वैच्छिक योगदान केवल <strong>Google Play Store</strong> (<code>Google Play Billing</code>) द्वारा संसाधित होता है; यह कोई अतिरिक्त फ़ीचर अनलॉक नहीं करता और DriverFlow भुगतान विवरण कभी नहीं देखता।</li>
             </ul>
 
             <h3>6. गैर-संबद्धता अस्वीकरण</h3>
-            <p>DriverFlow एक स्वतंत्र टूल है और Uber, Ola, Rapido, Zomato, Swiggy, DoorDash या किसी भी प्लेटफ़ॉर्म से संबद्ध या प्रायोजित नहीं है।</p>
+            <p>DriverFlow एक स्वतंत्र टूल है और Cabify, Uber या DiDi से संबद्ध या प्रायोजित नहीं है।</p>
 
             <h3>7. संपर्क जानकारी</h3>
             <p>गोपनीयता या सहायता संबंधी प्रश्नों के लिए संपर्क करें: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1409,12 +1409,12 @@
         <section class="policy-block">
             <span class="lang-tag">🇮🇩 Bahasa Indonesia</span>
             <h2>Kebijakan Privasi — DriverFlow (<code>com.driverflow</code>)</h2>
-            <p><strong>Pembaruan terakhir:</strong> November 2026 · <strong>Kontak Dukungan:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
+            <p><strong>Pembaruan terakhir:</strong> December 2026 · <strong>Kontak Dukungan:</strong> <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
             <p><strong>DriverFlow</strong> adalah asisten keselamatan berkendara visual dan suara untuk pengemudi dan kurir profesional. Kebijakan Privasi ini menjelaskan secara transparan mengapa aplikasi <strong>tidak mengumpulkan, menyimpan, atau membagikan data pribadi maupun sensitif pengguna</strong>.</p>
 
             <h3>1. Pengungkapan Jelas Penggunaan API AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Hanya Baca Sementara Tanpa Otomatisasi:</strong> DriverFlow menggunakan API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) dengan kemampuan gestur dinonaktifkan secara ketat di sistem (<code>android:canPerformGestures="false"</code> dan <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Hanya Baca Sementara Tanpa Otomatisasi:</strong> DriverFlow menggunakan API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) dengan kemampuan gestur dinonaktifkan secara ketat di sistem (<code>android:canPerformGestures="false"</code>). Saat aplikasi pengemudi terpilih menampilkan penawaran tanpa node teks aksesibilitas (mis. Flutter/canvas), DriverFlow melakukan OCR lokal sementara hanya di RAM (<code>canTakeScreenshot="true"</code>) dan langsung membuangnya tanpa menyimpan gambar atau mengirim data.</p>
             </div>
             <ul>
                 <li><strong>Tujuan tunggal:</strong> Saat penawaran masuk muncul di aplikasi yang dipilih pengguna, layanan membaca angka di layar secara pasif (tarif, jarak, dan estimasi waktu) untuk menghitung profitabilitas (<code>$/km</code> atau <code>$/mi</code> dan <code>$/h</code>), menampilkan lampu lalu lintas mengambang, dan mengumumkannya via <code>TextToSpeech</code>.</li>
@@ -1448,14 +1448,14 @@
                 <li><strong>Penghapusan instan:</strong> Hapus seluruh data lokal kapan saja dengan mengetuk <strong>'Setel ulang data lokal'</strong> di layar utama atau menghapus aplikasi.</li>
             </ul>
 
-            <h3>5. Uji Coba Gratis &amp; Pembelian Satu Kali (Google Play Billing)</h3>
+            <h3>5. Aplikasi 100% Gratis &amp; Donasi Sukarela Opsional (Google Play Billing)</h3>
             <ul>
-                <li><strong>Uji coba gratis 7 hari:</strong> Dihitung secara lokal sejak pemasangan pertama tanpa akun atau kartu.</li>
-                <li><strong>Lifetime Pass Satu Kali:</strong> Pembukaan permanen dilakukan lewat satu kali pembelian eksklusif melalui <strong>Google Play Store</strong> (<code>Google Play Billing</code>).</li>
+                <li><strong>100% gratis selamanya:</strong> DriverFlow sepenuhnya gratis tanpa iklan, tanpa akun, dan tanpa kartu kredit.</li>
+                <li><strong>Dukungan sukarela opsional:</strong> Donasi sukarela opsional diproses sepenuhnya oleh <strong>Google Play Store</strong> (<code>Google Play Billing</code>), tidak membuka fitur tambahan, dan DriverFlow tidak pernah mengakses data pembayaran.</li>
             </ul>
 
             <h3>6. Sanggahan Non-Afiliasi</h3>
-            <p>DriverFlow adalah alat bantu independen dan tidak berafiliasi dengan atau disponsori oleh Gojek, Grab, Uber, Maxim, inDrive, ShopeeFood, atau platform lainnya.</p>
+            <p>DriverFlow adalah alat bantu independen dan tidak berafiliasi dengan atau disponsori oleh Cabify, Uber, atau DiDi.</p>
 
             <h3>7. Informasi Kontak</h3>
             <p>Pertanyaan terkait privasi atau dukungan teknis: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1489,7 +1489,7 @@
 
             <h3>1. การเปิดเผยข้อมูลสำคัญเกี่ยวกับ AccessibilityService API</h3>
             <div class="highlight-box">
-                <p><strong>อ่านอย่างเดียวชั่วคราวโดยไม่มีระบบอัตโนมัติ:</strong> DriverFlow ใช้ Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) โดยปิดการจำลองท่าทางอย่างเคร่งครัดในระบบ (<code>android:canPerformGestures="false"</code> และ <code>canTakeScreenshot="false"</code>)</p>
+                <p><strong>อ่านอย่างเดียวชั่วคราวโดยไม่มีระบบอัตโนมัติ:</strong> DriverFlow ใช้ Android <code>AccessibilityService</code> API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) โดยปิดการจำลองท่าทางอย่างเคร่งครัดในระบบ (<code>android:canPerformGestures="false"</code>) เมื่อแอปขับรถที่เลือกแสดงงานโดยไม่มีโหนดข้อความการช่วยการเข้าถึง (เช่น Flutter/canvas) DriverFlow จะใช้ OCR แบบออฟไลน์ชั่วคราวในหน่วยความจำ RAM เท่านั้น (<code>canTakeScreenshot="true"</code>) และลบทิ้งทันทีโดยไม่บันทึกภาพหรือส่งข้อมูล</p>
             </div>
             <ul>
                 <li><strong>วัตถุประสงค์เดียว:</strong> เมื่อมีงานเสนอเข้ามาในแอปที่ผู้ใช้เลือก บริการจะอ่านค่าตัวเลขบนหน้าจอแบบพาสซีฟ (ค่าโดยสาร ระยะทาง และเวลาโดยประมาณ) เพื่อคำนวณความคุ้มค่า (<code>$/กม.</code> หรือ <code>$/ไมล์</code> และ <code>$/ชม.</code>) แสดงไฟจราจรลอย และอ่านผลผ่าน <code>TextToSpeech</code></li>
@@ -1523,14 +1523,14 @@
                 <li><strong>ลบข้อมูลทันที:</strong> ลบการตั้งค่าและข้อมูลในเครื่องทั้งหมดได้ตลอดเวลาโดยกด <strong>"รีเซ็ตข้อมูลในเครื่อง"</strong> บนหน้าจอหลักหรือถอนการติดตั้งแอป</li>
             </ul>
 
-            <h3>5. ทดลองใช้ฟรีและการซื้อครั้งเดียว (Google Play Billing)</h3>
+            <h3>5. แอปฟรี 100% และการสนับสนุนโดยสมัครใจ (Google Play Billing)</h3>
             <ul>
-                <li><strong>ทดลองใช้ฟรี 7 วัน:</strong> นับเวลาในเครื่องตั้งแต่ติดตั้งครั้งแรก โดยไม่ต้องสร้างบัญชีหรือใช้บัตร</li>
-                <li><strong>Lifetime Pass ซื้อครั้งเดียว:</strong> ปลดล็อกถาวรผ่านการซื้อครั้งเดียวที่ดำเนินการโดย <strong>Google Play Store</strong> (<code>Google Play Billing</code>) เท่านั้น</li>
+                <li><strong>ฟรี 100% ตลอดไป:</strong> DriverFlow ใช้งานได้ฟรีทั้งหมด ไม่มีโฆษณา ไม่ต้องสมัครบัญชี และไม่ต้องใช้บัตร</li>
+                <li><strong>การสนับสนุนตามความสมัครใจ:</strong> การสนับสนุนเพิ่มเติมดำเนินการผ่าน <strong>Google Play Store</strong> (<code>Google Play Billing</code>) เท่านั้น ไม่ได้ปลดล็อกฟีเจอร์พิเศษ และ DriverFlow ไม่เข้าถึงข้อมูลการชำระเงิน</li>
             </ul>
 
             <h3>6. ข้อจำกัดความรับผิดชอบด้านความไม่เกี่ยวข้อง</h3>
-            <p>DriverFlow เป็นเครื่องมืออิสระ และไม่มีส่วนเกี่ยวข้องหรือได้รับการสนับสนุนจาก Grab, Bolt, LINE MAN, Uber, DiDi, DoorDash หรือแพลตฟอร์มใดๆ</p>
+            <p>DriverFlow เป็นเครื่องมืออิสระ และไม่มีส่วนเกี่ยวข้องหรือได้รับการสนับสนุนจาก Cabify, Uber หรือ DiDi</p>
 
             <h3>7. ติดต่อเรา</h3>
             <p>สอบถามเกี่ยวกับความเป็นส่วนตัวหรือขอความช่วยเหลือทางเทคนิค: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
@@ -1564,7 +1564,7 @@
 
             <h3>1. Công bố Nổi bật về API AccessibilityService</h3>
             <div class="highlight-box">
-                <p><strong>Chỉ Đọc Tạm thời Không Tự động hóa:</strong> DriverFlow sử dụng API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) với thao tác cử chỉ bị tắt nghiêm ngặt trong cấu hình hệ thống (<code>android:canPerformGestures="false"</code> và <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>Chỉ Đọc Tạm thời Không Tự động hóa:</strong> DriverFlow sử dụng API Android <code>AccessibilityService</code> (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) với thao tác cử chỉ bị tắt nghiêm ngặt trong cấu hình hệ thống (<code>android:canPerformGestures="false"</code>). Khi ứng dụng tài xế đã chọn hiển thị cuốc xe không có nút văn bản trợ năng (ví dụ Flutter/canvas), DriverFlow thực hiện OCR ngoại tuyến tạm thời chỉ trong RAM (<code>canTakeScreenshot="true"</code>) và hủy ngay mà không lưu ảnh hay truyền dữ liệu.</p>
             </div>
             <ul>
                 <li><strong>Mục đích duy nhất:</strong> Khi có cuốc xe hoặc đơn giao hàng hiển thị trên ứng dụng bạn đã chọn, dịch vụ chỉ đọc thụ động các con số hiển thị trên màn hình (giá cước, quãng đường, thời gian ước tính) để tính tỷ suất sinh lời (<code>$/km</code> hoặc <code>$/mi</code> và <code>$/h</code>), hiển thị đèn giao thông nổi và đọc thông báo qua <code>TextToSpeech</code>.</li>
@@ -1598,14 +1598,14 @@
                 <li><strong>Xóa dữ liệu tức thì:</strong> Bạn có thể xóa toàn bộ dữ liệu cục bộ bất cứ lúc nào bằng nút <strong>"Đặt lại dữ liệu cục bộ"</strong> trên màn hình chính hoặc gỡ cài đặt ứng dụng.</li>
             </ul>
 
-            <h3>5. Dùng thử Miễn phí &amp; Mua Một lần (Google Play Billing)</h3>
+            <h3>5. Ứng dụng miễn phí 100% &amp; Ủng hộ tự nguyện tùy chọn (Google Play Billing)</h3>
             <ul>
-                <li><strong>Dùng thử miễn phí 7 ngày:</strong> Được tính cục bộ từ lần cài đặt đầu tiên, không cần tài khoản hay thẻ thanh toán.</li>
-                <li><strong>Gói Trọn đời một lần:</strong> Mở khóa vĩnh viễn thông qua một lần mua duy nhất do <strong>Google Play Store</strong> (<code>Google Play Billing</code>) xử lý độc quyền.</li>
+                <li><strong>Miễn phí 100% mãi mãi:</strong> DriverFlow hoàn toàn miễn phí, không quảng cáo, không cần tài khoản hay thẻ thanh toán.</li>
+                <li><strong>Ủng hộ tự nguyện tùy chọn:</strong> Mọi khoản ủng hộ tùy chọn đều do <strong>Google Play Store</strong> (<code>Google Play Billing</code>) xử lý độc quyền, không mở khóa tính năng bổ sung và DriverFlow không bao giờ truy cập dữ liệu thanh toán.</li>
             </ul>
 
             <h3>6. Tuyên bố Không Liên kết</h3>
-            <p>DriverFlow là công cụ độc lập và không liên kết, tài trợ hay chứng thực bởi Grab, Be, Xanh SM, Uber, ShopeeFood, DoorDash hoặc bất kỳ nền tảng nào khác.</p>
+            <p>DriverFlow là công cụ độc lập và không liên kết, tài trợ hay chứng thực bởi Cabify, Uber hay DiDi.</p>
 
             <h3>7. Thông tin Liên hệ</h3>
             <p>Mọi thắc mắc về quyền riêng tư hoặc hỗ trợ kỹ thuật xin liên hệ: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a>.</p>
@@ -1639,7 +1639,7 @@
 
             <h3>1. AccessibilityService APIに関する明確な開示</h3>
             <div class="highlight-box">
-                <p><strong>自動化を行わない揮発性読み取り専用動作：</strong> DriverFlowはAndroidの<code>AccessibilityService</code> API（<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>）を使用しますが、システム設定でジェスチャー実行を厳格に無効化しています（<code>android:canPerformGestures="false"</code>、<code>canTakeScreenshot="false"</code>）。</p>
+                <p><strong>自動化を行わない揮発性読み取り専用動作：</strong> DriverFlowはAndroidの<code>AccessibilityService</code> API（<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>）を使用しますが、システム設定でジェスチャー実行を厳格に無効化しています（<code>android:canPerformGestures="false"</code>）。選択されたドライバーアプリがアクセシビリティテキストノードを持たない画面（Flutter/canvasなど）でオファーを表示する場合、DriverFlowはRAM内のみで揮発性オンデバイスOCR（<code>canTakeScreenshot="true"</code>）を実行し、画像を保存・送信せず即座に破棄します。</p>
             </div>
             <ul>
                 <li><strong>唯一の目的：</strong> ユーザーが選択したアプリで案件オファーが表示された際、画面上の数値（報酬額・距離・予想時間）のみを受動的に読み取り、収益性（<code>$/km</code>または<code>$/mi</code>、<code>$/h</code>）を計算してフローティング信号を表示し、<code>TextToSpeech</code>で音声案内します。</li>
@@ -1673,14 +1673,14 @@
                 <li><strong>即時削除：</strong> メイン画面の<strong>「ローカルデータをリセット」</strong>をタップするか、アプリをアンインストールすることでいつでも全データを削除できます。</li>
             </ul>
 
-            <h3>5. 無料トライアルと買い切り購入（Google Play Billing）</h3>
+            <h3>5. 完全無料アプリ＆任意の応援（Google Play Billing）</h3>
             <ul>
-                <li><strong>7日間の無料トライアル：</strong> 初回インストールから端末ローカルで計測され、アカウント登録やカード入力は不要です。</li>
-                <li><strong>一度きりのライフタイムパス：</strong> 恒久ロック解除は<strong>Google Play Store</strong>（<code>Google Play Billing</code>）のみで処理される単発購入によって行われます。</li>
+                <li><strong>ずっと完全無料：</strong>DriverFlowは広告なし・機能制限なし・アカウントやカード不要で完全無料で利用できます。</li>
+                <li><strong>任意の応援：</strong>開発を支援する任意のチップは<strong>Google Play Store</strong>（<code>Google Play Billing</code>）のみで処理されます。追加機能の解放はなく、DriverFlowが決済情報にアクセスすることはありません。</li>
             </ul>
 
             <h3>6. 非提携に関する免責事項</h3>
-            <p>DriverFlowは独立したツールであり、Uber、DiDi、出前館、DoorDash、その他いかなる配車・配達プラットフォームとも提携・承認・後援関係にありません。</p>
+            <p>DriverFlowは独立したツールであり、Cabify、Uber、DiDiとは一切提携・承認・後援関係にありません。</p>
 
             <h3>7. お問い合わせ</h3>
             <p>本プライバシーポリシーやサポートに関するお問い合わせ：<a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
@@ -1714,7 +1714,7 @@
 
             <h3>1. AccessibilityService API 사용에 관한 중요 고지</h3>
             <div class="highlight-box">
-                <p><strong>자동화 없는 휘발성 읽기 전용 작동:</strong> DriverFlow는 시스템 설정에서 제스처 실행을 엄격히 비활성화한 상태에서 Android <code>AccessibilityService</code> API(<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>)를 사용합니다(<code>android:canPerformGestures="false"</code>, <code>canTakeScreenshot="false"</code>).</p>
+                <p><strong>자동화 없는 휘발성 읽기 전용 작동:</strong> DriverFlow는 시스템 설정에서 제스처 실행을 엄격히 비활성화한 상태에서 Android <code>AccessibilityService</code> API(<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>)를 사용합니다(<code>android:canPerformGestures="false"</code>). 선택한 드라이버 앱이 접근성 텍스트 노드 없이 콜을 표시하는 경우(예: Flutter/canvas), DriverFlow는 RAM 내에서만 휘발성 온디바이스 OCR(<code>canTakeScreenshot="true"</code>)을 수행하며 이미지를 저장하거나 전송하지 않고 즉시 폐기합니다.</p>
             </div>
             <ul>
                 <li><strong>단독 목적:</strong> 사용자가 선택한 앱에 콜/배달 제안이 표시되면 화면의 숫자(운임, 거리, 예상 시간)만 수동으로 읽어 수익성(<code>$/km</code> 또는 <code>$/mi</code>, <code>$/h</code>)을 계산하고 플로팅 신호등을 표시하며 <code>TextToSpeech</code>로 안내합니다.</li>
@@ -1748,14 +1748,14 @@
                 <li><strong>즉시 삭제:</strong> 메인 화면의 <strong>'로컬 데이터 초기화'</strong> 버튼을 누르거나 앱을 삭제하여 언제든 모든 데이터를 지울 수 있습니다.</li>
             </ul>
 
-            <h3>5. 무료 체험 및 일회성 구매(Google Play Billing)</h3>
+            <h3>5. 100% 무료 앱 및 자발적 후원 (Google Play Billing)</h3>
             <ul>
-                <li><strong>7일 무료 체험:</strong> 계정 생성이나 카드 등록 없이 첫 설치 시점부터 기기 내에서 로컬로 계산됩니다.</li>
-                <li><strong>일회성 평생 패스:</strong> 영구 잠금 해제는 <strong>Google Play Store</strong>(<code>Google Play Billing</code>)에서 단독 처리되는 1회 인앱 결제로 진행됩니다.</li>
+                <li><strong>평생 100% 무료:</strong> DriverFlow는 광고, 계정, 카드 등록 없이 모든 기능을 완전히 무료로 제공합니다.</li>
+                <li><strong>선택적 자발적 후원:</strong> 자발적 후원은 오직 <strong>Google Play Store</strong>(<code>Google Play Billing</code>)에서만 처리되며, 추가 기능을 잠금 해제하지 않고 DriverFlow는 결제 정보에 접근하지 않습니다.</li>
             </ul>
 
             <h3>6. 비제휴 면책 조항</h3>
-            <p>DriverFlow는 독립적인 도구이며 Uber, 카카오, 배민, 쿠팡, DiDi, DoorDash 또는 어떠한 플랫폼과도 제휴·후원 관계가 없습니다.</p>
+            <p>DriverFlow는 독립적인 도구이며 Cabify, Uber 또는 DiDi와 제휴·후원 관계가 없습니다.</p>
 
             <h3>7. 연락처</h3>
             <p>개인정보 보호 및 기술 지원 문의: <a href="mailto:driverflow.support@gmail.com">driverflow.support@gmail.com</a></p>
